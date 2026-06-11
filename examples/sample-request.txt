@@ -1,0 +1,4 @@
+Create an automated workflow that syncs new CRM leads from a dealer web form
+into Zoho CRM. Validate email and phone, normalize country codes, default
+lead source to "Dealer Portal" when missing, log every attempt to SQL, and
+produce a summary for the sales ops team.

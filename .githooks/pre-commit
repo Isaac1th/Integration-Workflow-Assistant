@@ -1,0 +1,14 @@
+#!/bin/sh
+# Gitflow safeguard: block direct commits on protected integration branches.
+
+branch=$(git symbolic-ref --short HEAD 2>/dev/null)
+
+case "$branch" in
+  main|develop)
+    echo "ERROR: Direct commits to '$branch' are blocked by Gitflow policy."
+    echo "Create a feature/*, bugfix/*, release/*, or hotfix/* branch instead."
+    exit 1
+    ;;
+esac
+
+exit 0

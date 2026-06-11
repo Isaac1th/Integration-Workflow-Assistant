@@ -1,0 +1,27 @@
+{
+  "name": "integration-workflow-assistant",
+  "version": "0.1.0",
+  "description": "AI-powered Integration Workflow Assistant — learn subagents via CRM lead-sync scenario",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "tools": "tsx src/runTools.ts",
+    "test:tools": "tsx src/testTools.ts",
+    "build": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.11.5",
+    "better-sqlite3": "^11.9.1",
+    "dotenv": "^16.4.7",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

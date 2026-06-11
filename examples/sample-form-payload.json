@@ -1,0 +1,10 @@
+{
+  "firstName": "Alex",
+  "lastName": "Rivera",
+  "email": "alex.rivera@example.com",
+  "phone": "(555) 012-3456",
+  "country": "US",
+  "company": "Rivera Motors",
+  "leadSource": "",
+  "notes": "Interested in fleet units"
+}
